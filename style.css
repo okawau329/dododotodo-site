@@ -55,6 +55,8 @@ dl { margin: 0; }
 dt { font-weight: 800; padding-top: 0.9rem; border-top: 1px solid #888; }
 dd { margin: 0.3rem 0 1rem; }
 .button { display: inline-block; background: #111; color: #fff; font-weight: 800; padding: 0.65rem 1rem; }
+.contact { border: 2px solid #111; padding: 1rem; }
+.contact p { margin: 0.6rem 0 0; overflow-wrap: anywhere; }
 .site-footer { border-top: 2px solid #111; }
 
 @media (max-width: 33rem) {
